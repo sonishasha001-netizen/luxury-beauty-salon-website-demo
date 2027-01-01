@@ -1,0 +1,6 @@
+{
+  "name": "Arti Makeovers & Beauty Salon",
+  "description": "Premium editorial beauty salon website featuring real-time 3D scrolling choreography, full service catalog, interactive transformations, gallery lightbox, and online appointment demo booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
